@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniMercado Bom Preço</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="bg-success text-white p-3">
+    <div class="container">
+      <h1>MiniMercado Bom Preço</h1>
+      <nav>
+        <a href="#produtos" class="text-white me-3">Produtos</a>
+        <a href="#servicos" class="text-white me-3">Serviços</a>
+        <a href="#cadastro" class="text-white">Cadastro</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Carrossel de Promoções -->
+  <div id="carouselPromo" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="imagens/promocao1.jpg" class="d-block w-100" alt="Promoção frutas frescas">
+      </div>
+      <div class="carousel-item">
+        <img src="imagens/promocao2.jpg" class="d-block w-100" alt="Promoção bebidas geladas">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselPromo" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselPromo" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- Seção de Produtos -->
+  <main class="container my-5">
+    <section id="produtos">
+      <h2>Produtos</h2>
+
+      <h3>Hortifruti</h3>
+      <div class="row">
+        <div class="col-md-6 item">
+          <img src="imagens/maca.jpeg" alt="Maçã vermelha fresca" class="img-fluid">
+          <p>Maçã - R$ 5,00/kg</p>
+        </div>
+        <div class="col-md-6 item">
+          <img src="imagens/banana.jpg" alt="Banana Nanica" class="img-fluid">
+          <p>Banana - R$ 4,00/kg</p>
+        </div>
+      </div>
+
+      <h3>Bebidas</h3>
+      <div class="row">
+        <div class="col-md-6 item">
+          <img src="imagens/agua.jpg" alt="Água Mineral 500ml" class="img-fluid">
+          <p>Água 500ml - R$ 2,50</p>
+        </div>
+        <div class="col-md-6 item">
+          <img src="imagens/refrigerante.jpg" alt="Refrigerante lata" class="img-fluid">
+          <p>Refrigerante Lata - R$ 5,00</p>
+        </div>
+      </div>
+
+      <h3>Higiene e Limpeza</h3>
+      <div class="row">
+        <div class="col-md-6 item">
+          <img src="imagens/sabonete.jpg" alt="Sabonete perfumado" class="img-fluid">
+          <p>Sabonete - R$ 2,00</p>
+        </div>
+        <div class="col-md-6 item">
+          <img src="imagens/detergente.jpg" alt="Detergente neutro" class="img-fluid" >
+          <p>Detergente - R$ 2,50</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="my-5">
+      <h2>Serviços</h2>
+      <p>Entrega rápida - R$ 5,00</p>
+      <p>Recarga de celular - A partir de R$ 10,00</p>
+    </section>
+
+    <!-- Cadastro -->
+    <section id="cadastro" class="my-5">
+      <h2>Cadastro de Cliente</h2>
+      <form id="formCadastro">
+        <div class="mb-3">
+          <label for="nome" class="form-label">Nome:</label>
+          <input type="text" id="nome" name="nome" class="form-control" placeholder="Digite seu nome" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="cpf" class="form-label">CPF:</label>
+          <input type="number" id="cpf" name="cpf" class="form-control" placeholder="Somente números" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Sexo:</label><br>
+          <input type="radio" name="sexo" value="M" required> Masculino
+          <input type="radio" name="sexo" value="F"> Feminino
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">E-mail:</label>
+          <input type="email" id="email" class="form-control" placeholder="exemplo@email.com" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="telefone" class="form-label">Telefone:</label>
+          <input type="tel" id="telefone" class="form-control" placeholder="(xx) xxxxx-xxxx" required>
+        </div>
+
+        <!-- Agendamento -->
+        <h3>Agendamento</h3>
+        <div class="mb-3">
+          <label class="form-label">Forma de retirada:</label><br>
+          <input type="radio" name="retirada" value="local" required> Retirada no local
+          <input type="radio" name="retirada" value="entrega"> Tele-entrega
+        </div>
+
+        <div class="mb-3">
+          <label for="data" class="form-label">Data:</label>
+          <input type="date" id="data" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="hora" class="form-label">Horário:</label>
+          <input type="time" id="hora" class="form-control" required>
+        </div>
+
+        <button type="submit" class="btn btn-success">Cadastrar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer id="contato" class="bg-success text-white text-center p-3">
+    <p>&copy; 2025 MiniMercado Bom Preço</p>
+    <p>Email: goettemsb@gmail.com</p>
+    <p>Desenvolvido por Bruno Daniel Goettems</p>
+    <nav>
+      <a href="#produtos" class="text-white">Produtos</a> | 
+      <a href="#servicos" class="text-white">Serviços</a>
+    </nav>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>
